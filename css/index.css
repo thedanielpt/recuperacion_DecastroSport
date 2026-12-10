@@ -1,0 +1,35 @@
+.main-information {
+    margin-top: 35px;
+}
+
+/* Contenido del artículo */
+
+.main-information article {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Título */
+
+.main-information article h2 {
+    color: var(--navy-dark);
+}
+
+/* Párrafos */
+
+.main-information article p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--ink-soft);
+}
+
+@media (width < 450px) {
+    .main-information article p {
+        font-size: 0.9rem;
+    }
+
+    .main-information article h2 {
+        font-size: 1.3rem;
+    }
+}

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/calculadoras.css">
+    <link rel="stylesheet" href="../css/general.css">
+    <title>Calculadora</title>
+</head>
+<body id="pagina-calculadoras">
+    <header>
+        
+    </header>
+
+    <main>
+        <div class="container-main">
+            <aside class="asid-column">
+
+                <h3>Utilidades</h3>
+
+                <ul class="asid-list-left">
+                    <li><a href="calcularas.html">Calculadora IMC</a></li>
+
+                    <li><a href="calcularas.html">Calculadora FCM</a></li>
+
+                    <li><a href="calcularas.html">Categoria</a></li>
+
+                    <li><a href="calcularas.html">Horario</a></li>
+                </ul>
+            </aside>
+
+            <!--Calculadoras-->
+
+            <section class="main-information">
+
+                <!--Calculadoras IMC-->
+
+                <h2>Utilidades</h2>
+
+                <!-- GRID DE CALCULADORAS -->
+
+                <div class="section-calculators">
+
+                    <!-- Calculadora IMC -->
+
+                    <!-- Se le pone un id, para que se pueda ir de forma directa desde un enlace en otro html -->
+                    <article class="calculator" id="calculadora-imc">
+
+                        <div class="calculator-div-title">
+                            <h3>Calculadora de IMC</h3>
+                        </div>
+
+                        <div class="calculator-div-information">
+
+                            <form action="">
+
+                                <div class="input-group">
+                                    <label for="kilos">Kilos (kg)</label>
+                                    <input type="number" name="kilos" id="kilos" placeholder="EJ: 40kg" >
+                                </div>
+
+                                <div class="input-group">
+                                    <label for="estatura">Estatura (cm)</label>
+                                    <input type="number" name="estatura" id="estatura" placeholder="Ej: 120">
+                                </div>
+
+                                <input type="button" class="form-button" value="Calcular IMC" id="btn-IMC">
+
+                            </form>
+
+                            <div class="information-respuesta">
+                                <p id="response-text-IMC">Introduce tus datos y pulsa "Calcular IMC"</p>
+                            </div>
+
+                            <ul id="lista-IMC">
+
+                                <li data-max="16.00">&lt;16.00 — Infrapeso (delgadez severa)</li>
+
+                                <li data-min="16.01" data-max="16.90">16.00–16.99 — Infrapeso (delgadez moderada)</li>
+
+                                <li data-min="17.00" data-max="18.49">17.00–18.49 — Infrapeso (delgadez aceptable)</li>
+
+                                <li data-min="18.50" data-max="24.99">18.50–24.99 — Peso normal</li>
+
+                                <li data-min="25.00" data-max="29.99">25.00–29.99 — Sobrepeso</li>
+
+                                <li data-min="30.00" data-max="34.99">30.00–34.99 — Obeso (Tipo I)</li>
+
+                                <li data-min="35.00" data-max="40.00">35.00–40.00 — Obeso (Tipo II)</li>
+
+                                <li data-min="40.00">&gt;40.00 — Obeso (Tipo III)</li>
+
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Calculadora FMC -->
+                    <!-- Se le pone un id, para que se pueda ir de forma directa desde un enlace en otro html -->
+
+                    <article class="calculator" id="calculadora-FMC">
+
+                        <div class="calculator-div-title">
+                            <h3>Frecuencias Cardiacas Máximas</h3>
+                        </div>
+
+                        <div class="calculator-div-information">
+
+                            <form action="">
+
+                                <div class="input-group">
+                                    <label for="edad">Edad</label>
+                                    <input type="number" name="edad" id="edad" placeholder="EJ: 16">
+                                </div>
+
+                                <div class="input-group">
+
+                                    <label for="sexo">Sexo</label>
+
+                                    <select name="sexo" id="sexo">
+                                        <option value="hombre">Hombre</option>
+                                        <option value="mujer">Mujer</option>
+                                    </select>
+
+                                </div>
+
+                                <input type="button"class=" form-button" value="Calcular FMC" id="btn-FMC">
+
+                            </form>
+
+                            <div class="information-respuesta">
+                                <p id="response-text-FMC"> Introduce tus datos y pulsa "Calcular FMC" </p>
+                            </div>
+
+                            <ul id="lista-FMC">
+
+                                <li data-min="0.60" data-max="0.70">Zona de recuperación (60%-70%)</li>
+
+                                <li data-min="0.71" data-max="0.80">Zona aeróbica (70%-80%)</li>
+
+                                <li data-min="0.81" data-max="0.90">Zona anaeróbica (80%-90%)</li>
+
+                                <li data-min="0.91" data-max="1">Línea roja (90%-100%)</li>
+
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Categoría por edad -->
+                    <!-- Se le pone un id, para que se pueda ir de forma directa desde un enlace en otro html -->
+
+                    <article class="calculator" id="calculadora-edad">
+
+                        <div class="calculator-div-title">
+                            <h3>Categoría por edad</h3>
+                        </div>
+
+                        <div class="calculator-div-information">
+
+                            <form action="">
+
+                                <div class="input-group">
+
+                                    <label for="edad-categoria">Edad</label>
+
+                                    <input type="number" name="edad-categoria" id="edad-categoria" placeholder="EJ: 2014">
+
+                                </div>
+
+                                <input type="button" class="form-button" value="Calcular edad" id="btn-edad">
+
+                            </form>
+
+                            <div class="information-respuesta">
+
+                                <p id="respuesta-edad">Introduce tu edad para conocer tu categoría</p>
+
+                            </div>
+
+                            <ul id="lista-edad">
+
+                                <li data-min="8" data-max="10">Benjamín (8-10)</li>
+
+                                <li data-min="11" data-max="12">Alevin (11-12)</li>
+
+                                <li data-min="13" data-max="14">Infantil (13-14)</li>
+
+                                <li data-min="15" data-max="16">Cadetes (15-16)</li>
+
+                                <li data-min="17" data-max="19">Juveniles (17-19)</li>
+
+                                <li data-min="20">Senior (20 en adelante)</li>
+
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- HORARIO FUERA DEL GRID -->
+                <!-- Se le pone un id, para que se pueda ir de forma directa desde un enlace en otro html -->
+
+                <article class="horario-grande" id="horarios">
+
+                    <div class="calculator-div-title">
+                        <h3>Horario de la asociación</h3>
+                    </div>
+
+                    <!--Horario mañana-->
+
+                    <div class="horario-bloque">
+
+                        <h4>Mañana (9:00-15:00, lunes a viernes)</h4>
+                        
+
+                        <!--Falta dejar el table limpio y hacerlo todo desde el js-->
+                        <table class="tabla-morning">
+
+                            <thead>
+
+                                <tr>
+                                    <th scope="cop-1">Hora</th>
+                                    <th scope="cop-1">Lun</th>
+                                    <th scope="cop-1">Mar</th>
+                                    <th scope="cop-1">Mié</th>
+                                    <th scope="cop-1">Jue</th>
+                                    <th scope="cop-1">Vie</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- Horario tarde -->
+
+                    <div class="horario-bloque">
+
+                        <h4>Tarde (16:00-21:00, lunes a domingo)</h4>
+
+                        <table class="tabla-afternoon">
+
+                            <thead>
+
+                                <tr>
+                                    <th scope="cop-1">Hora</th>
+                                    <th scope="cop-1">Lun</th>
+                                    <th scope="cop-1">Mar</th>
+                                    <th scope="cop-1">Mié</th>
+                                    <th scope="cop-1">Jue</th>
+                                    <th scope="cop-1">Vie</th>
+                                    <th scope="cop-1">Sáb</th>
+                                    <th scope="cop-1">Dom</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <aside class="asid-column">
+                
+                <h3>¿Sabías que...</h3>
+                
+                <ul class="asid-list-right">
+
+                    <li>El IMC no distingue masa muscular de grasa</li>
+
+                    <li>La FCM es orientativa, no un valor médico exacto</li>
+
+                </ul>
+                
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        
+    </footer>
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>

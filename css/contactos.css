@@ -1,0 +1,49 @@
+/* Contenido principal */
+
+.main-information {
+    margin: 35px 50px 0 50px;
+}
+
+.main-information article {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.4rem;
+    margin-bottom: 10px;
+}
+
+.form-div input{
+    height: 30px;
+    padding-left: 5px;
+    width: 80%;
+    min-width: 200px;
+    border: solid 1px;
+    border-radius: 4px;
+}
+
+.form-div input:not(:placeholder-shown) {
+  border-color: #C0392B;
+  background-color: #FDEDEC;
+}
+
+.form-div input:valid {
+  border-color: #2FA84F;
+  background-color: #EAFAF1;
+} 
+
+#form-mensaje {
+    height: 50px;
+    width: 100%;
+    min-width: 200px;
+    border: solid 1px;
+    border-radius: 4px;
+
+    /*Es para que el ususairo no pueda poner el height y width que quiera*/
+    resize: none;
+}
