@@ -115,21 +115,19 @@ export function insertarHeader() {
     header.appendChild(div);
 
     //Cargamos el calendario con la fecha
-    cargarCalendario();
+    cargarCalendario(anio, mes, dia, calendario);
 }
 
 //Carga el calendario con la fecha del dia de hoy con el objeto Date
-export function cargarCalendario() {
+export function cargarCalendario(anio, mes, dia, calendario) {
 
     const date = new Date();
-
-    const anio = document.querySelector(".cal-anio");
-    const mes = document.querySelector(".cal-mes");
-    const dia = document.querySelector(".cal-dia");
 
     if (!anio || !mes || !dia) return;
 
     anio.textContent = date.getFullYear();
     mes.textContent = Meses[date.getMonth()];
     dia.textContent = date.getDate();
+
+    calendario.dateTime = `${anio.textContent}-${(date.getMonth() + 1)}-${dia.textContent}`;
 }
