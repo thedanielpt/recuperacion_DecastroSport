@@ -1,11 +1,15 @@
-const formulario = document.querySelector(".form-contactos");
-const mensajeInformativo = document.getElementById("mensaje-informativo");
+export function iniciarContacto() {
+    const formulario = document.querySelector(".form-contactos");
+    if (!formulario) return;
 
-window.validarForm = function () {
-    mensajeInformativo.textContent = "";
-    if (formulario.reportValidity()) {
-        mensajeInformativo.textContent = "Formulario validado correctamente.";
-    } else {
-        mensajeInformativo.textContent = "Revisa los campos marcados e inténtalo de nuevo.";
-    }
-};
+    const boton = formulario.querySelector(".form-button");
+    const mensajeInformativo = document.getElementById("mensaje-informativo");
+
+    boton.addEventListener("click", () => {
+        if (formulario.reportValidity()) {
+            mensajeInformativo.textContent = "Formulario validado correctamente.";
+        } else {
+            mensajeInformativo.textContent = "Revisa los campos marcados e inténtalo de nuevo.";
+        }
+    });
+}

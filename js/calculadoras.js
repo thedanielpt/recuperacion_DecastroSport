@@ -202,11 +202,13 @@ function autorellenarTabla(selector, horarios, dias) {
     tabla.replaceChildren(cabecera, cuerpo);
 }
 
-//Tablas que se muestran
-autorellenarTabla(".tabla-morning", HORARIO_MORNING, DIAS_SEMANA);
-autorellenarTabla(".tabla-afternoon", HORARIO_AFTERNOON, DIAS_SEMANA);
+export function iniciarCalculadoras() {
+    if (!document.getElementById("pagina-calculadoras")) return;
 
-//Se le añade a los botones el EventListener que el corresponde
-botonIMC.addEventListener("click", mostrarIMC);
-botonFCM.addEventListener("click", mostrarFCM);
-botonEdad.addEventListener("click", mostrarEdad);
+    autorellenarTabla(".tabla-morning", HORARIO_MORNING, DIAS_SEMANA);
+    autorellenarTabla(".tabla-afternoon", HORARIO_AFTERNOON, DIAS_SEMANA);
+
+    botonIMC.addEventListener("click", mostrarIMC);
+    botonFCM.addEventListener("click", mostrarFCM);
+    botonEdad.addEventListener("click", mostrarEdad);
+}

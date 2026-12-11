@@ -1,0 +1,29 @@
+.aviso-legal {
+    align-items: flex-start;
+    margin-bottom: 0;
+    padding: clamp(1.5rem, 5vw, 4rem) 1rem;
+    background-color: var(--surface);
+}
+
+.aviso-legal .main-information {
+    max-width: 760px;
+    padding: clamp(1.25rem, 5vw, 3rem);
+    border-radius: 0.75rem;
+    color: var(--navy);
+}
+
+.aviso-legal h2 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+}
+
+.aviso-legal h3 {
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.aviso-legal p {
+    color: var(--ink-soft);
+    line-height: 1.65;
+}

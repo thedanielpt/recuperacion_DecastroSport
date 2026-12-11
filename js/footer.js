@@ -41,6 +41,20 @@ export function insertarFooter() {
     const enlaceLegal = el("a", { texto: "Aviso legal", clase: "legal-link",
         atributos: { href: "aviso_legal.html" } });
 
+    enlaceLegal.addEventListener("click", evento => {
+        const ventana = window.open(
+            enlaceLegal.href, "avisoLegal",
+            "popup,width=700,height=500,toolbar=no,location=no,menubar=no,scrollbars=no",
+        );
+
+        if (!ventana) {
+            throw new Error("la ventana no se ha podido abrir por un error");
+        }
+
+        //Evita que la pagina donde llames al aviso, tambien cambie a ese archivo
+        evento.preventDefault();
+    });
+
     // Creamos el texto que aparece después del enlace
     const textoLegal = document.createTextNode(
         " --- se abrira en una ventana sin barras de scroll ni de menu" );
@@ -53,8 +67,6 @@ export function insertarFooter() {
 
     // Introducimos el párrafo dentro del contenedor
     div.appendChild(parrafoLegal);
-
-    /*** INSERTAR FOOTER ***/
 
     // Introducimos el contenedor dentro del footer
     footer.appendChild(div);
