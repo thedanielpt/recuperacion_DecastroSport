@@ -2,7 +2,7 @@
 import { el } from "./utils.js";
 
 //Meses del año
-const Meses = [
+const meses = [
     "Ene", "Feb", "Mar",
     "Abr", "May", "Jun",
     "Jul", "Ago", "Sep",
@@ -126,7 +126,7 @@ export function cargarCalendario(anio, mes, dia, calendario) {
     if (!anio || !mes || !dia) return;
 
     anio.textContent = date.getFullYear();
-    mes.textContent = Meses[date.getMonth()];
+    mes.textContent = meses[date.getMonth()];
     dia.textContent = date.getDate();
 
     calendario.dateTime = `${anio.textContent}-${(date.getMonth() + 1)}-${dia.textContent}`;

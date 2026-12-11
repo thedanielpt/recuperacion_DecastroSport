@@ -133,6 +133,7 @@
 .horario-bloque {
     width: 100%;
     margin-bottom: 30px;
+    overflow-x: auto;
 }
 
 .horario-bloque h4 {
@@ -154,9 +155,23 @@
     font-size: 1rem;
 }
 
-.horario-bloque table thead tr th, .horario-bloque table tbody tr td {
+.horario-bloque th, .horario-bloque td {
     padding: 3px;
     text-align: center;
+}
+
+.horario-marca {
+    display: none;
+}
+
+@media (width < 450px) {
+    .horario-abierto {
+        display: none;
+    }
+
+    .horario-marca {
+        display: inline;
+    }
 }
 .calculator li.activo {
     color: var(--orange);

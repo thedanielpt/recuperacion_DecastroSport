@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/calculadoras.css">
     <link rel="stylesheet" href="../css/general.css">
-    <title>Calculadora</title>
+    <title>Calculadoras</title>
 </head>
 <body id="pagina-calculadoras">
     <header>
@@ -218,30 +218,8 @@
 
                     <div class="horario-bloque">
 
-                        <h4>Mañana (9:00-15:00, lunes a viernes)</h4>
-                        
-
-                        <!--Falta dejar el table limpio y hacerlo todo desde el js-->
-                        <table class="tabla-morning">
-
-                            <thead>
-
-                                <tr>
-                                    <th scope="cop-1">Hora</th>
-                                    <th scope="cop-1">Lun</th>
-                                    <th scope="cop-1">Mar</th>
-                                    <th scope="cop-1">Mié</th>
-                                    <th scope="cop-1">Jue</th>
-                                    <th scope="cop-1">Vie</th>
-                                </tr>
-
-                            </thead>
-
-                            <tbody>
-
-                            </tbody>
-
-                        </table>
+                        <h4 id="horario-manana">Mañana (9:00-15:00, lunes a viernes)</h4>
+                        <table class="tabla-morning" aria-labelledby="horario-manana"></table>
 
                     </div>
 
@@ -250,30 +228,8 @@
 
                     <div class="horario-bloque">
 
-                        <h4>Tarde (16:00-21:00, lunes a domingo)</h4>
-
-                        <table class="tabla-afternoon">
-
-                            <thead>
-
-                                <tr>
-                                    <th scope="cop-1">Hora</th>
-                                    <th scope="cop-1">Lun</th>
-                                    <th scope="cop-1">Mar</th>
-                                    <th scope="cop-1">Mié</th>
-                                    <th scope="cop-1">Jue</th>
-                                    <th scope="cop-1">Vie</th>
-                                    <th scope="cop-1">Sáb</th>
-                                    <th scope="cop-1">Dom</th>
-                                </tr>
-
-                            </thead>
-
-                            <tbody>
-
-                            </tbody>
-
-                        </table>
+                        <h4 id="horario-tarde">Tarde (16:00-21:00, lunes a domingo)</h4>
+                        <table class="tabla-afternoon" aria-labelledby="horario-tarde"></table>
 
                     </div>
 
@@ -301,6 +257,6 @@
         
     </footer>
     <script type="module" src="../js/main.js"></script>
-    <script src="../js/calculadoras.js"></script>
+    <script type="module" src="../js/calculadoras.js"></script>
 </body>
 </html>

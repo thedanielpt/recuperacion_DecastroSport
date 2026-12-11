@@ -1,3 +1,21 @@
+import { el } from "./utils.js";
+
+const HORARIO_MORNING = [
+    "9:00 - 11:00",
+    "11:00 - 13:00",
+    "13:00 - 15:00",
+];
+
+const HORARIO_AFTERNOON = [
+    "16:00 - 17:00",
+    "17:00 - 18:00",
+    "18:00 - 19:00",
+    "19:00 - 20:00",
+    "20:00 - 21:00",
+];
+
+const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
+
 // Elementos de la calculadora de IMC
 const inputKilos = document.getElementById("kilos");
 const inputEstatura = document.getElementById("estatura");
@@ -33,7 +51,7 @@ function mostrarIMC() {
         }
 
         const kilos = parseFloat(inputKilos.value);
-        
+
         const estatura = parseFloat(inputEstatura.value) / 100;
 
         const imc = (kilos / ((estatura) ** 2)).toFixed(2);
@@ -143,6 +161,50 @@ function colorearRango(lista, valor) {
         }
     }
 }
+
+function autorellenarTabla(selector, horarios, dias) {
+    //Busca el elemento en el html
+    const tabla = document.querySelector(selector);
+
+    if (!tabla) return;
+    //Hacemos el thead de la tabla
+    const cabecera = el("thead");
+    const filaCabecera = el("tr");
+    const hora = el("th", {texto: "Hora", atributos: { scope: "col" }});
+    filaCabecera.appendChild(hora);
+    for (const titulo of dias) {
+        filaCabecera.appendChild(el("th", { texto: titulo }));
+    }
+    //Añadimos todos los elementos de fila cabecera en cabecera
+    cabecera.appendChild(filaCabecera);
+
+    //Crewameos el elememnto tbody de la tabla
+    const cuerpo = el("tbody");
+    //Bucle que creara todas las columnas del tbody
+    for (const horario of horarios) {
+        const fila = el("tr");
+        fila.appendChild(el("td", { texto: horario }));
+
+        //Bucle que crea toda las filas de la columna
+        for (let columna = 0; columna < dias.length; columna++) {
+            const celda = el("td");
+            //Se le añade dos, para que el css pueda controlar quien es el que muestra, 
+            // dependiendo del tamaño de la pantalla
+            celda.append(
+                el("span", { texto: "Open", clase: "horario-abierto" }),
+                el("span", { texto: "✓", clase: "horario-marca"}),
+            );
+            fila.appendChild(celda);
+        }
+        cuerpo.appendChild(fila);
+    }
+    //Une la cabecera y elc uerpo con la tabla
+    tabla.replaceChildren(cabecera, cuerpo);
+}
+
+//Tablas que se muestran
+autorellenarTabla(".tabla-morning", HORARIO_MORNING, DIAS_SEMANA);
+autorellenarTabla(".tabla-afternoon", HORARIO_AFTERNOON, DIAS_SEMANA);
 
 //Se le añade a los botones el EventListener que el corresponde
 botonIMC.addEventListener("click", mostrarIMC);
