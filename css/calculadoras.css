@@ -158,3 +158,11 @@
     padding: 3px;
     text-align: center;
 }
+.calculator li.activo {
+    color: var(--orange);
+}
+
+.resultado-zona {
+    font-weight: bold;
+    color: #E8590C;
+}

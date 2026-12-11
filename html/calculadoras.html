@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,13 +19,13 @@
                 <h3>Utilidades</h3>
 
                 <ul class="asid-list-left">
-                    <li><a href="calcularas.html">Calculadora IMC</a></li>
+                    <li><a href="#calculadora-imc">Calculadora IMC</a></li>
 
-                    <li><a href="calcularas.html">Calculadora FCM</a></li>
+                    <li><a href="#calculadora-FCM">Calculadora FCM</a></li>
 
-                    <li><a href="calcularas.html">Categoria</a></li>
+                    <li><a href="#calculadora-edad">Categoria</a></li>
 
-                    <li><a href="calcularas.html">Horario</a></li>
+                    <li><a href="#horarios">Horario</a></li>
                 </ul>
             </aside>
 
@@ -55,13 +55,13 @@
                             <form action="">
 
                                 <div class="input-group">
-                                    <label for="kilos">Kilos (kg)</label>
-                                    <input type="number" name="kilos" id="kilos" placeholder="EJ: 40kg" >
+                                    <label for="kilos">Peso (kg)</label>
+                                    <input type="number" name="kilos" id="kilos" placeholder="Ej: 40" min="0.01" max="1000" step="any" required>
                                 </div>
 
                                 <div class="input-group">
                                     <label for="estatura">Estatura (cm)</label>
-                                    <input type="number" name="estatura" id="estatura" placeholder="Ej: 120">
+                                    <input type="number" name="estatura" id="estatura" placeholder="Ej: 120" min="0.01" max="500" step="any" required>
                                 </div>
 
                                 <input type="button" class="form-button" value="Calcular IMC" id="btn-IMC">
@@ -69,26 +69,26 @@
                             </form>
 
                             <div class="information-respuesta">
-                                <p id="response-text-IMC">Introduce tus datos y pulsa "Calcular IMC"</p>
+                                <p id="response-text-IMC" role="status">Introduce tus datos y pulsa "Calcular IMC"</p>
                             </div>
 
                             <ul id="lista-IMC">
 
                                 <li data-max="16.00">&lt;16.00 — Infrapeso (delgadez severa)</li>
 
-                                <li data-min="16.01" data-max="16.90">16.00–16.99 — Infrapeso (delgadez moderada)</li>
+                                <li data-min="16.00" data-max="17.00">16.00–16.99 — Infrapeso (delgadez moderada)</li>
 
-                                <li data-min="17.00" data-max="18.49">17.00–18.49 — Infrapeso (delgadez aceptable)</li>
+                                <li data-min="17.00" data-max="18.50">17.00–18.49 — Infrapeso (delgadez aceptable)</li>
 
-                                <li data-min="18.50" data-max="24.99">18.50–24.99 — Peso normal</li>
+                                <li data-min="18.50" data-max="25.00">18.50–24.99 — Peso normal</li>
 
-                                <li data-min="25.00" data-max="29.99">25.00–29.99 — Sobrepeso</li>
+                                <li data-min="25.00" data-max="30.00">25.00–29.99 — Sobrepeso</li>
 
-                                <li data-min="30.00" data-max="34.99">30.00–34.99 — Obeso (Tipo I)</li>
+                                <li data-min="30.00" data-max="35.00">30.00–34.99 — Obeso (Tipo I)</li>
 
-                                <li data-min="35.00" data-max="40.00">35.00–40.00 — Obeso (Tipo II)</li>
+                                <li data-min="35.00" data-max="40.01">35.00–40.00 — Obeso (Tipo II)</li>
 
-                                <li data-min="40.00">&gt;40.00 — Obeso (Tipo III)</li>
+                                <li data-min="40.01">&gt;40.00 — Obeso (Tipo III)</li>
 
                             </ul>
 
@@ -97,10 +97,10 @@
                     </article>
 
 
-                    <!-- Calculadora FMC -->
+                    <!-- Calculadora FCM -->
                     <!-- Se le pone un id, para que se pueda ir de forma directa desde un enlace en otro html -->
 
-                    <article class="calculator" id="calculadora-FMC">
+                    <article class="calculator" id="calculadora-FCM">
 
                         <div class="calculator-div-title">
                             <h3>Frecuencias Cardiacas Máximas</h3>
@@ -112,7 +112,7 @@
 
                                 <div class="input-group">
                                     <label for="edad">Edad</label>
-                                    <input type="number" name="edad" id="edad" placeholder="EJ: 16">
+                                    <input type="number" name="edad" id="edad" placeholder="Ej: 16" min="1" max="120" required>
                                 </div>
 
                                 <div class="input-group">
@@ -126,23 +126,23 @@
 
                                 </div>
 
-                                <input type="button"class=" form-button" value="Calcular FMC" id="btn-FMC">
+                                <input type="button" class="form-button" value="Calcular FCM" id="btn-FCM">
 
                             </form>
 
                             <div class="information-respuesta">
-                                <p id="response-text-FMC"> Introduce tus datos y pulsa "Calcular FMC" </p>
+                                <p id="response-text-FCM" role="status"> Introduce tus datos y pulsa "Calcular FCM" </p>
                             </div>
 
-                            <ul id="lista-FMC">
+                            <ul id="lista-FCM">
 
-                                <li data-min="0.60" data-max="0.70">Zona de recuperación (60%-70%)</li>
+                                <li data-min="0.60" data-max="0.70">Zona de recuperación (60%-70%)<span class="resultado-zona"></span></li>
 
-                                <li data-min="0.71" data-max="0.80">Zona aeróbica (70%-80%)</li>
+                                <li data-min="0.70" data-max="0.80">Zona aeróbica (70%-80%)<span class="resultado-zona"></span></li>
 
-                                <li data-min="0.81" data-max="0.90">Zona anaeróbica (80%-90%)</li>
+                                <li data-min="0.80" data-max="0.90">Zona anaeróbica (80%-90%)<span class="resultado-zona"></span></li>
 
-                                <li data-min="0.91" data-max="1">Línea roja (90%-100%)</li>
+                                <li data-min="0.90" data-max="1">Línea roja (90%-100%)<span class="resultado-zona"></span></li>
 
                             </ul>
 
@@ -166,33 +166,33 @@
 
                                 <div class="input-group">
 
-                                    <label for="edad-categoria">Edad</label>
+                                    <label for="edad-categoria">Año de nacimiento</label>
 
-                                    <input type="number" name="edad-categoria" id="edad-categoria" placeholder="EJ: 2014">
+                                    <input type="number" name="edad-categoria" id="edad-categoria" placeholder="Ej: 2014" min="1900" required>
 
                                 </div>
 
-                                <input type="button" class="form-button" value="Calcular edad" id="btn-edad">
+                                <input type="button" class="form-button" value="Calcular categoría" id="btn-edad">
 
                             </form>
 
                             <div class="information-respuesta">
 
-                                <p id="respuesta-edad">Introduce tu edad para conocer tu categoría</p>
+                                <p id="respuesta-edad" role="status">Introduce tu año de nacimiento para conocer tu categoría</p>
 
                             </div>
 
                             <ul id="lista-edad">
 
-                                <li data-min="8" data-max="10">Benjamín (8-10)</li>
+                                <li data-min="8" data-max="11">Benjamín (8-10)</li>
 
-                                <li data-min="11" data-max="12">Alevin (11-12)</li>
+                                <li data-min="11" data-max="13">Alevin (11-12)</li>
 
-                                <li data-min="13" data-max="14">Infantil (13-14)</li>
+                                <li data-min="13" data-max="15">Infantil (13-14)</li>
 
-                                <li data-min="15" data-max="16">Cadetes (15-16)</li>
+                                <li data-min="15" data-max="17">Cadetes (15-16)</li>
 
-                                <li data-min="17" data-max="19">Juveniles (17-19)</li>
+                                <li data-min="17" data-max="20">Juveniles (17-19)</li>
 
                                 <li data-min="20">Senior (20 en adelante)</li>
 
@@ -301,5 +301,6 @@
         
     </footer>
     <script type="module" src="../js/main.js"></script>
+    <script src="../js/calculadoras.js"></script>
 </body>
 </html>
