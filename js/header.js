@@ -2,12 +2,8 @@
 import { el } from "./utils.js";
 
 //Meses del año
-const meses = [
-    "Ene", "Feb", "Mar",
-    "Abr", "May", "Jun",
-    "Jul", "Ago", "Sep",
-    "Oct", "Nov", "Dic"
-];
+const meses = [ "Ene", "Feb", "Mar", "Abr", "May", "Jun",
+    "Jul", "Ago", "Sep", "Oct", "Nov", "Dic" ];
 
 //Array que contiene el lso enlaces de las distintas pantallas
 const enlaces = [
